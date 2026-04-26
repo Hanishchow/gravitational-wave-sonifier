@@ -1,0 +1,13 @@
+[project]
+name = "gravitational-wave-sonifier"
+version = "0.1.0"
+description = "Gravitational wave chirp sonification — hear black holes merge"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
